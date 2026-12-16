@@ -53,6 +53,7 @@ public class DataMigrationServiceImpl implements DataMigrationService<Map<String
     private final Map<String, Function<CaseDetails, Map<String, Object>>> migrations = Map.of(
         "DFPL-log", this::triggerOnlyMigration,
         "DFPL-3463", this::triggerOnlyMigration,
+        "DFPL-3456", this::triggerOnlyMigration,
         "DFPL-3465-remove", this::triggerOnlyMigration,
         "DFPL-3465-restore", this::triggerOnlyMigration
     );
