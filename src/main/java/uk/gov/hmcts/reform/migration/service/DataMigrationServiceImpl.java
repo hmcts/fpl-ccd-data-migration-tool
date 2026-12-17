@@ -52,10 +52,7 @@ public class DataMigrationServiceImpl implements DataMigrationService<Map<String
     private static final String ORDERS = "orders";
     private final Map<String, Function<CaseDetails, Map<String, Object>>> migrations = Map.of(
         "DFPL-log", this::triggerOnlyMigration,
-        "DFPL-3466", this::triggerOnlyMigration,
-        "DFPL-3456", this::triggerOnlyMigration,
-        "DFPL-3465-remove", this::triggerOnlyMigration,
-        "DFPL-3465-restore", this::triggerOnlyMigration
+        "DFPL-3446", this::triggerOnlyMigration
     );
 
     private final Map<String, EsQuery> queries = Map.of(
